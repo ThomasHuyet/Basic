@@ -1,0 +1,17 @@
+# Secrets locaux
+.env
+.env.*
+!.env.example
+
+# Données de santé : jamais d'export réel (montre, appli santé, tableur) dans le repo.
+# Seuls les fichiers fictifs de tests/fixtures/ sont versionnés.
+*.csv
+*.xlsx
+*.fit
+*.gpx
+*.tcx
+*.zip
+!tests/fixtures/**
+
+node_modules
+dist
