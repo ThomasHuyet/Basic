@@ -10,7 +10,7 @@ Basic est distinct d'[Optimizer](https://github.com/ThomasHuyet/Optimizer), qui 
 
 Cadrage de la V1 en cours : la direction du projet est encore à choisir. Pas encore de code, la spec doit d'abord être validée.
 
-Fiche, décisions et idées du projet : vault [One-Piece](https://github.com/ThomasHuyet/One-Piece), dossier `Projets/Basic/`.
+Fiche, décisions et idées du projet : vault [One-Piece](https://github.com/ThomasHuyet/One-Piece), dossier `Agents/Jarvis/Projets/Basic/`.
 
 ## Principes
 
